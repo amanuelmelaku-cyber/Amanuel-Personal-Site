@@ -1,0 +1,23 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  padding: 1.5rem;
+}
+
+header,
+main,
+footer {
+  max-width: 800px;
+  margin: 0 auto 2rem;
+}
+
+section {
+  margin-top: 1.5rem;
+}
+
