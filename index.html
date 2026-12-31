@@ -3,31 +3,84 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>My Personal Site</title>
+  <title>Amanuel Melaku | Personal Profile</title>
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
+
   <header>
+    <img src="images/profile.jpg" alt="Profile Photo" class="profile-photo" />
     <h1>Amanuel Melaku</h1>
-    
+    <p class="tagline">Software Engineering Student</p>
+    <p class="contact-links">
+      Email: <a href="mailto:helloyouaman@gmail.com">helloyouaman@gmail.com</a> |
+      <a href="https://github.com/amanuelmelaku-cyber/" target="_blank">GitHub</a> |
+      Bahir Dar, Ethiopia
+    </p>
   </header>
 
   <main>
     <section id="about">
-      <h2>About</h2>
-      <p>My name is Amanuel Melaku, 3rd year student at BiT Software Engineering Department ..............</p>
+      <h2>About Me</h2>
+      <p>
+        Hi! I am a student studying Software Engineering.
+        I enjoy building simple web applications and learning about databases and networking.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li>HTML, CSS & JavaScript</li>
+        <li>PHP & MySQL</li>
+        <li>C++ & Java</li>
+        <li>Database Design & Networking</li>
+      </ul>
     </section>
 
     <section id="projects">
       <h2>Projects</h2>
-      <div id="project-list">
-        
+
+      <div class="project-card">
+        <h3>Inventory App</h3>
+        <p>A simple web app built with HTML, CSS, JS, and PHP.</p>
+        <p class="project-links">
+          <a href="https://github.com/amanuelmelaku-cyber/Amanuel-Inventory-Manager/tree/main/inventory_app" target="_blank">View on GitHub</a>
+        </p>
       </div>
+
+      <div class="project-card">
+        <h3>Personal Website</h3>
+        <p>My personal profile page with a PHP + MySQL comment form.</p>
+        <p class="project-links">
+          <a href="https://github.com/amanuelmelaku-cyber/Amanuel-Personal-Site" target="_blank">View on GitHub</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Leave a Comment / Contact Me</h2>
+      <form id="contact-form" action="php/submit_contact.php" method="POST">
+        <label for="full_name">Name *</label>
+        <input type="text" id="full_name" name="full_name" placeholder="Your full name" />
+
+        <label for="email">Email *</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" />
+
+        <label for="phone">Contact / Phone (Optional)</label>
+        <input type="tel" name="phone" pattern="[0-9+\-\s]{7,20}" title="Use digits, spaces, +, or -" placeholder="+251 "/>
+
+        <label for="comment">Comment / Message *</label>
+        <textarea id="comment" name="comment" rows="4" placeholder="Write your message here..."></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+      <p id="message"></p>
     </section>
   </main>
 
   <footer>
-    <p id="status-msg">Skeleton v0.1</p>
+    <p>&copy; 2026 Amanuel Melaku. All rights reserved.</p>
   </footer>
 
   <script src="js/script.js"></script>
