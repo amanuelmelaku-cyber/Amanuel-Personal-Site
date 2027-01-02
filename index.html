@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <!-- Makes the website scale properly on phones and tablets -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Amanuel Melaku | Personal Profile</title>
   <link rel="stylesheet" href="css/styles.css" />
@@ -12,6 +13,7 @@
     <img src="images/profile.jpg" alt="Profile Photo" class="profile-photo" />
     <h1>Amanuel Melaku</h1>
     <p class="tagline">Software Engineering Student</p>
+    <button type="button" id="theme-toggle">Dark Mode</button>
     <p class="contact-links">
       Email: <a href="mailto:helloyouaman@gmail.com">helloyouaman@gmail.com</a> |
       <a href="https://github.com/amanuelmelaku-cyber/" target="_blank">GitHub</a> |
@@ -24,7 +26,7 @@
     <section id="about">
       <h2>About Me</h2>
       <p>
-        Hello! I am a university student studying software engineering.
+        Hello. I am a university student studying software engineering.
         I enjoy turning ideas into working programs, whether that means building simple full-stack
         websites with HTML, CSS, JavaScript, PHP, and MySQL, exploring system design with UML diagrams,
         or practicing computer networking and database normalization. Outside of coding assignments,
@@ -71,7 +73,7 @@
         <h3>Inventory App</h3>
         <p>A simple web app built with HTML, CSS, JS, and PHP to track items cleanly.</p>
         <p class="project-links">
-          <a href="https://github.com/amanuelmelaku-cyber/Amanuel-Inventory-Manager/tree/main/inventory_app" target="_blank">View on GitHub</a>
+          <a href="https://github.com/amanuelmelaku-cyber/Amanuel-Inventory-Manager/tree/main/" target="_blank">View on GitHub</a>
         </p>
       </div>
 
@@ -88,16 +90,17 @@
       <h2>Leave a Comment / Contact Me</h2>
       <form id="contact-form" action="php/submit_contact.php" method="POST">
         <label for="full_name">Name *</label>
-        <input type="text" id="full_name" name="full_name" placeholder="Your full name" />
+        <input type="text" id="full_name" name="full_name" placeholder="Your full name" required />
 
         <label for="email">Email *</label>
-        <input type="email" id="email" name="email" placeholder="you@example.com" />
+        <input type="email" id="email" name="email" placeholder="you@example.com" required />
 
         <label for="phone">Contact / Phone (Optional)</label>
+        <!-- pattern allows digits (0-9), +, -, and spaces (\s), between 7 and 20 characters long -->
         <input type="tel" id="phone" name="phone" pattern="[0-9+\-\s]{7,20}" title="Use digits, spaces, +, or -" placeholder="+251..." />
 
         <label for="comment">Comment / Message *</label>
-        <textarea id="comment" name="comment" rows="4" placeholder="Write your message here..."></textarea>
+        <textarea id="comment" name="comment" rows="4" placeholder="Write your message here..." required></textarea>
 
         <button type="submit">Send Message</button>
       </form>

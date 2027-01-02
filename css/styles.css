@@ -1,3 +1,4 @@
+/* Reset default spacing and make padding/borders count inside an element's total width */
 * {
   box-sizing: border-box;
   margin: 0;
@@ -12,6 +13,7 @@ body {
   line-height: 1.6;
 }
 
+/* Main card boxes: max-width caps size on big screens; "auto" left/right centers them */
 header, main, footer {
   max-width: 700px;
   margin: 0 auto 20px;
@@ -25,6 +27,7 @@ header {
   text-align: center;
 }
 
+/* Makes the photo a circle and crops it cleanly without stretching (object-fit: cover) */
 .profile-photo {
   width: 130px;
   height: 130px;
@@ -44,6 +47,10 @@ header {
   text-decoration: none;
 }
 
+.contact-links a:hover {
+  text-decoration: underline;
+}
+
 section {
   margin-bottom: 25px;
 }
@@ -54,10 +61,12 @@ h2 {
   padding-bottom: 5px;
 }
 
+/* Removes bullet points from skills and goals lists */
 .skills-list {
   list-style: none;
 }
 
+/* Turns each list item into a rounded pill/badge that sits side-by-side */
 .skills-list li {
   display: inline-block;
   background-color: lightblue;
@@ -75,6 +84,7 @@ h2 {
   margin-bottom: 10px;
   border-radius: 5px;
 }
+
 .project-links {
   margin-top: 6px;
 }
@@ -89,6 +99,7 @@ h2 {
   text-decoration: underline;
 }
 
+/* Flexbox column stacks form labels and inputs vertically with 8px space between them */
 form {
   display: flex;
   flex-direction: column;
@@ -116,8 +127,64 @@ button:hover {
   background-color: darkblue;
 }
 
+/* Small toggle button spacing inside the header */
+#theme-toggle {
+  margin-top: 10px;
+  padding: 6px 12px;
+  font-size: 14px;
+}
+
 footer {
   text-align: center;
   color: gray;
   font-size: 14px;
+}
+
+/* =========================================================
+   SIMPLE DARK MODE
+   Adding "dark-mode" to <body> overrides the light colors
+   above using higher specificity (body.dark-mode ...).
+   ========================================================= */
+body.dark-mode {
+  background-color: black;
+  color: whitesmoke;
+}
+
+body.dark-mode header,
+body.dark-mode main,
+body.dark-mode footer {
+  background-color: dimgray;
+  border-color: gray;
+  color: whitesmoke;
+}
+
+body.dark-mode .tagline,
+body.dark-mode footer {
+  color: lightgray;
+}
+
+body.dark-mode h2 {
+  border-bottom-color: gray;
+}
+
+body.dark-mode .contact-links a,
+body.dark-mode .project-links a {
+  color: lightblue;
+}
+
+body.dark-mode .skills-list li {
+  background-color: steelblue;
+  color: white;
+}
+
+body.dark-mode .project-card {
+  background-color: slategray;
+  border-color: lightgray;
+}
+
+body.dark-mode input,
+body.dark-mode textarea {
+  background-color: gainsboro;
+  color: black;
+  border-color: silver;
 }
